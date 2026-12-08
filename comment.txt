@@ -129,13 +129,17 @@ with React.
 6. WHAT THIS STEP DID NOT DO YET
 ------------------------------------
 
-On purpose, to keep this change reviewable:
-  - None of the actual course/dashboard/questionnaire pages were
-    ported yet — only landing, signup, login, and one dashboard page
-    that proves the login wall works
-  - The theme switcher, font size slider, stress wearable code, and
-    courses are still only in the old "my-app" — they get ported next,
-    screen by screen
+Update: courses, the dashboard, the theme switcher, the font size slider,
+and the behavior questionnaire were ported in a later step — see section 9
+below for what changed and why. What's still not done, on purpose:
+  - The stress wearable code (the Arduino bracelet that reads heart rate
+    and skin temperature) was NOT ported. It needs the physical device to
+    test, which this step doesn't have. Everything that only needs a web
+    browser and the behavior questionnaire's answers WAS ported, including
+    the machine learning model that predicts a behavior profile from those
+    answers — that part never needed the bracelet, only needed the
+    wearable's live sensor readings, which the courses/dashboard/
+    questionnaire step does not touch.
   - The database is still SQLite, not Postgres
   - Nothing has been deployed anywhere — this only runs on your own
     computer so far
@@ -212,8 +216,103 @@ HOW TO RUN THE TESTS:
     cd apps/web
     pnpm install
     pnpm db:push      (creates the local database file, dev.db)
+    pnpm db:seed      (loads the courses and questionnaire into it)
     pnpm dev           (starts the app at http://localhost:3000)
 
-Try it: go to /signup, create an account, get sent to /dashboard.
+Try it: go to /signup, create an account, get sent to /dashboard. Click
+"Browse all courses", enroll in one, watch a video, check that "My
+Courses" now shows a progress percentage. Try /dashboard/assessment too.
 Open a private/incognito window and go straight to /dashboard — you'll
 get bounced to /login, which is the whole point of this step.
+
+
+9. COURSES, DASHBOARD, THEMES, AND THE QUESTIONNAIRE
+--------------------------------------------------------
+
+This step ported everything a student actually does day-to-day: browsing
+courses, watching a lesson, tracking progress, changing the theme and
+text size, and taking the behavior questionnaire. The goal was a website
+that works end-to-end on its own, without needing the old Express
+server or the physical wearable at all.
+
+THE COURSE DATA ITSELF:
+
+OLD: the real course content (two real courses — "IBM Data Science" and
+"Meta Database Engineering", with real video lessons and transcripts)
+lived in server/aspieByteGrad.db, a SQLite file that was never committed
+in a usable way and that the server's own code only half-used (some of
+the API routes the frontend called, like /program, didn't even have a
+matching route on the server — they would have failed if anyone had
+actually tried them).
+
+NEW: that same course data was read out of the old database file once,
+cleaned up, and saved as a plain JSON file (apps/web/src/db/seed/
+course-data.json). Running `pnpm db:seed` loads it into the new
+database. This means the new app doesn't depend on the old database
+file still existing on anyone's machine — the content travels with the
+new project.
+
+THE DATABASE SHAPE:
+
+OLD: course -> program -> module -> content, a 4-level chain, where
+"program" never had more than one row per course — it existed but did
+nothing a 3-level chain couldn't also do.
+
+NEW: course -> module -> content. One fewer table, same information.
+Enrolling in a course and finishing a lesson are both now separate,
+simple tables (enrollments, content_progress) — see apps/web/src/db/
+schema.ts for the full picture, with comments explaining each table.
+
+HOW "PROGRESS: X%" WORKS:
+
+OLD: the database had a column for this (progressBar) but nothing in
+the server ever actually wrote a number into it — it was always
+whatever value got typed in by hand when the test data was created.
+
+NEW: progress is never stored as a number at all. It's calculated every
+time the page loads, as (lessons finished) / (lessons in the course).
+See getCourseProgress in apps/web/src/lib/courses.ts. This means it can
+never show a stale or wrong number — there's nothing to go stale.
+
+THE VIDEOS THEMSELVES:
+
+The real lesson videos (about 790MB of them) already exist inside
+my-app/public, and were already part of this repository's history
+before this project started. Rather than copying all 790MB a second
+time into apps/web (which would make the repository even bigger for no
+reason), apps/web/public/legacy-media is a symlink pointing back at
+my-app/public. The new app serves the exact same video files through
+that link — nothing was duplicated.
+
+THEMES AND TEXT SIZE:
+
+OLD: ThemeContext.js and FontSizeContext.js held the theme and font
+size in React state only — refreshing the page reset both back to
+default every time.
+
+NEW: theme and font size are columns on the user's own row in the
+database (see the "users" table in schema.ts). Settings page changes
+save immediately through PATCH /api/user/settings, and the dashboard
+layout reads them back on every page load, so they survive a refresh,
+closing the tab, or logging in from a different computer. The 4 themes
+themselves (light, dark, halloween, summer) are the exact same colors
+as the old themes.js — apps/web/src/lib/themes.ts says so directly in
+its comments. Real ADHD/sensory-sensitive themes beyond these 4 are
+still a follow-up, not something this step invented.
+
+THE BEHAVIOR QUESTIONNAIRE:
+
+OLD: three separate page components (Questionnaire1.jsx, stepTwo.jsx,
+MyComponent.jsx) passed data between each other using React Router's
+page-navigation state, which disappears if the page is ever refreshed
+mid-questionnaire.
+
+NEW: one component (apps/web/src/app/dashboard/assessment/
+AssessmentFlow.tsx) runs the whole thing — a short screening round,
+then a longer follow-up on whichever 3 topics scored highest, then the
+same small machine-learning model the old project trained (the actual
+.json/.bin model files were copied over unchanged) runs in the
+student's own browser to predict a behavior profile, which gets saved
+through POST /api/assessment/submit. This still doesn't touch the
+wearable at all — the questionnaire was always just typed answers, 0-4,
+same as before.

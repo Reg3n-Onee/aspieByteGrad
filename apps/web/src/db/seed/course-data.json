@@ -1,0 +1,888 @@
+{
+  "courses": [
+    {
+      "courseId": 101,
+      "name": "IBM Data Science",
+      "description": "Prepare for a career in the high-growth field of data science. In this program, you\u2019ll develop the skills, tools, and portfolio to have a competitive edge in the job market as an entry-level data scientist in as little as 5 months. No prior knowledge of computer science or programming languages is required. \n\nData science involves gathering, cleaning, organizing, and analyzing data with the goal of extracting helpful insights and predicting expected outcomes. The demand for skilled data scientists who can use data to tell compelling stories to inform business decisions has never been greater. \n\nYou\u2019ll learn in-demand skills used by professional data scientists including databases, data visualization, statistical analysis, predictive modeling, machine learning algorithms, and data mining. You\u2019ll also work with the latest languages, tools,and libraries including Python, SQL, Jupyter notebooks, Github, Rstudio, Pandas, Numpy, ScikitLearn, Matplotlib, and more.\n\nUpon completing the full program, you will have built a portfolio of data science projects to provide you with the confidence to excel in your interviews. You will also receive access to join IBM\u2019s Talent Network where you\u2019ll see job opportunities as soon as they are posted, recommendations matched to your skills and interests, and tips and tricks to help you stand apart from the crowd. ",
+      "durationMinutes": 107,
+      "coverImage": "/images/ai-course-cover.png",
+      "modules": [
+        {
+          "moduleId": 2001,
+          "name": "Defining Data Science and What Data Scientists Do",
+          "contents": [
+            {
+              "contentId": 3001,
+              "name": "Course Syllabus",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3002,
+              "name": "Professional Certificate Career Support",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3003,
+              "name": "What is Data Science?",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/Defining_data_sceince/what_is_data_science1/index.mp4",
+              "transcriptPath": "/legacy-media/Defining_data_sceince/what_is_data_science1/Transcript.txt"
+            },
+            {
+              "contentId": 3004,
+              "name": "Fundamentals of Data Science",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/Defining_data_sceince/Fundamental_of_data_science2/index.mp4",
+              "transcriptPath": "/legacy-media/Defining_data_sceince/Fundamental_of_data_science2/subtitle.txt"
+            },
+            {
+              "contentId": 3005,
+              "name": "The Many Paths to Data Science",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/Defining_data_sceince/The_many_path_to_data_science3/index.mp4",
+              "transcriptPath": "/legacy-media/Defining_data_sceince/The_many_path_to_data_science3/subtitle.txt"
+            },
+            {
+              "contentId": 3006,
+              "name": "Advice for New Data Scientists",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/Defining_data_sceince/Advice_for_new_data_scientists4/index.mp4",
+              "transcriptPath": "/legacy-media/Defining_data_sceince/Advice_for_new_data_scientists4/subtitle.txt"
+            },
+            {
+              "contentId": 3007,
+              "name": "Defining Data Science Summary",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            }
+          ]
+        },
+        {
+          "moduleId": 2002,
+          "name": "Data Science Topics",
+          "contents": [
+            {
+              "contentId": 3008,
+              "name": "Foundations of Big Data",
+              "type": "video",
+              "durationSeconds": 300,
+              "videoUrl": "/legacy-media/Big_data_and_data_mining/Foundation_of_big_data1/index.mp4",
+              "transcriptPath": "/legacy-media/Big_data_and_data_mining/Foundation_of_big_data1/subtitle.txt"
+            },
+            {
+              "contentId": 3009,
+              "name": "What is Hadoop?",
+              "type": "video",
+              "durationSeconds": 360,
+              "videoUrl": "/legacy-media/Big_data_and_data_mining/What_is_hadoop2/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3010,
+              "name": "How Big Data is Driving Digital Transformation",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/Big_data_and_data_mining/How_big_data_drives_dig_transform3/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3011,
+              "name": "Data Science Skills & Big Data",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/Big_data_and_data_mining/DS_skills&bigdata4/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3012,
+              "name": "Data Scientists at New York University",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/Big_data_and_data_mining/DSts_at_NY_university5/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3013,
+              "name": "Big Data and Data Mining Summary",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            }
+          ]
+        },
+        {
+          "moduleId": 2003,
+          "name": "Data Science in Business ",
+          "contents": [
+            {
+              "contentId": 3014,
+              "name": "How Data Science is Saving Lives",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/DS_in_Business1/How_DS_saving_lives1/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3015,
+              "name": "How Should Companies Get Started in Data Science?",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/DS_in_Business1/How_companies_get_started_DS2/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3016,
+              "name": "Applications of Data Science",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/DS_in_Business1/Application_of_DS3/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3017,
+              "name": "Data Science in Business Summary",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3018,
+              "name": "How Can Somone Become a Data Scientist?",
+              "type": "video",
+              "durationSeconds": 300,
+              "videoUrl": "/legacy-media/Career_recruiting__in_DS2/How_can_someone_becomeaDSt1/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3019,
+              "name": "Careers in Data Science",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/Career_recruiting__in_DS2/Career_in_DS3/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3020,
+              "name": "Careers in Data Science Summary",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": 102,
+      "name": "Meta Database Engineering",
+      "description": "Want to get started in the world of database engineering? This program is taught by industry-recognized experts at Meta. You\u2019ll learn the key skills required to create, manage and manipulate databases, as well as industry-standard programming languages and software such as SQL, Python, and Django used for supporting outstanding websites and apps like Facebook, Instagram and more.\n\nIn this program, you\u2019ll learn:\n\nCore techniques and methods to structure and manage databases. \nAdvanced techniques to write database driven applications and advanced data modeling concepts. \nMySQL database management system (DBMS) and data creation, querying and manipulation.\nHow to code and use Python Syntax\nHow to prepare for technical interviews for database engineer roles.\nAny third-party trademarks and other intellectual property (including logos and icons) referenced in the learning experience remain the property of their respective owners. Unless specifically identified as such, Coursera\u2019s use of third-party intellectual property does not indicate any relationship, sponsorship, or endorsement between Coursera and the owners of these trademarks or other intellectual property.",
+      "durationMinutes": 480,
+      "coverImage": "/images/bigdata-course-cover.png",
+      "modules": [
+        {
+          "moduleId": 2004,
+          "name": "Introduction to Databases",
+          "contents": [
+            {
+              "contentId": 3021,
+              "name": "Introduction to the program",
+              "type": "reading",
+              "durationSeconds": 120,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3022,
+              "name": "Introduction to databases",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/course_introduction/2intro_to_databases/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3023,
+              "name": "A Day in the Life of a Database Engineer",
+              "type": "video",
+              "durationSeconds": 360,
+              "videoUrl": "/legacy-media/course_introduction/3ADIL_of_db_Engineer/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3024,
+              "name": "Course Syllabus: introduction to Database",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3025,
+              "name": "How to be successful in this course",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3026,
+              "name": "What is Database?",
+              "type": "video",
+              "durationSeconds": 300,
+              "videoUrl": "/legacy-media/databases_and_data/1what_is_database/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3027,
+              "name": "How is data related?",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/databases_and_data/2how_is_data_related/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3028,
+              "name": "Relational data example charts",
+              "type": "reading",
+              "durationSeconds": 600,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3029,
+              "name": "Alternative types of databases",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/databases_and_data/4alternative_types_of_databases/index.mp4",
+              "transcriptPath": null
+            }
+          ]
+        },
+        {
+          "moduleId": 2005,
+          "name": "Create-Read-Update and Delete (CRUD) Operations",
+          "contents": [
+            {
+              "contentId": 3030,
+              "name": "Numeric Data types",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/sql_data_types/1numeric_data_types/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3031,
+              "name": "String Data types",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/sql_data_types/4string_data_types/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3032,
+              "name": "Default values",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/sql_data_types/7default_values/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3033,
+              "name": "CREATE and DROP Data Base",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/create_and_read/1create_and_drop_database/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3034,
+              "name": "CREATE TABLE statement",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/create_and_read/2create_table_statemement/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3035,
+              "name": "ALTER TABLE statement",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/create_and_read/3alter_table_statment/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3036,
+              "name": "INSERT statement",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/create_and_read/4insert_statment/index .mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3037,
+              "name": "Creating tables",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3038,
+              "name": "SELECT statement",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/create_and_read/8select_statment/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3039,
+              "name": "INSERT into SELECT statement",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/create_and_read/9insert_into_select/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3040,
+              "name": "Updating data",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/update_and_delete/1update_data/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3041,
+              "name": "Deleting data",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/update_and_delete/2deleting_data/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3042,
+              "name": "Summary of CRUD Operation",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/update_and_delete/6module_summary_crud_operation/index.mp4",
+              "transcriptPath": null
+            }
+          ]
+        },
+        {
+          "moduleId": 2006,
+          "name": "SQL Operators and sorting and filtering data",
+          "contents": [
+            {
+              "contentId": 3043,
+              "name": "SQL Arithmetic operators",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/sql_operators/1sql_arithmetic_operators/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3044,
+              "name": "SQL Arithmetic operator Examples",
+              "type": "reading",
+              "durationSeconds": 1800,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3045,
+              "name": "Operators in Use",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/sql_operators/3operators_in_use/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3046,
+              "name": "SQL omparison operators",
+              "type": "video",
+              "durationSeconds": 300,
+              "videoUrl": "/legacy-media/sql_operators/4sql_comparison_operators/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3047,
+              "name": "SQL comparison operators examples",
+              "type": "reading",
+              "durationSeconds": 1800,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3048,
+              "name": "ORDER By clause",
+              "type": "video",
+              "durationSeconds": 300,
+              "videoUrl": "/legacy-media/sorting_and_filtering_data/1Order_by_clause/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3049,
+              "name": "Types of ordering/sorting",
+              "type": "reading",
+              "durationSeconds": 1800,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3050,
+              "name": "WHERE clause",
+              "type": "video",
+              "durationSeconds": 420,
+              "videoUrl": "/legacy-media/sorting_and_filtering_data/3where_clause/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3051,
+              "name": "WHERE clause uses",
+              "type": "reading",
+              "durationSeconds": 1800,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3052,
+              "name": "SELECT DISTINCT clause",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/sorting_and_filtering_data/7select_distinct_clause/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3053,
+              "name": "SELECT DISTINCT clause in use",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3054,
+              "name": "Module Summary SQL operators",
+              "type": "video",
+              "durationSeconds": 60,
+              "videoUrl": "/legacy-media/sorting_and_filtering_data/9module_summary_sql_operators/index.mp4",
+              "transcriptPath": null
+            }
+          ]
+        },
+        {
+          "moduleId": 2007,
+          "name": "Database Design",
+          "contents": [
+            {
+              "contentId": 3055,
+              "name": "Database schema",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/designing_database_schema/1database_schma/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3056,
+              "name": "Exploring database schema",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3057,
+              "name": "Schema in use",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/designing_database_schema/3schema_in_use/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3058,
+              "name": "Types of database schema",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/designing_database_schema/4types_of_database_schema/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3059,
+              "name": "Building a schema",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3060,
+              "name": "Table relationships",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/relational_databse_design/1table_relationship/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3061,
+              "name": "Rational model",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3062,
+              "name": "Primary Key",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/relational_databse_design/3primary_key/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3063,
+              "name": "Foreign Key",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/relational_databse_design/4foreign_key/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3064,
+              "name": "Keys in Depth",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3065,
+              "name": "Finding Entities",
+              "type": "video",
+              "durationSeconds": 180,
+              "videoUrl": "/legacy-media/relational_databse_design/7finding_entities/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3066,
+              "name": "Entity Relationship Diagram (ERD)",
+              "type": "reading",
+              "durationSeconds": 1800,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3067,
+              "name": "What is Database Normalization?",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/database_normalization/1what_is_db_normalization/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3068,
+              "name": "Data Normalization",
+              "type": "reading",
+              "durationSeconds": 900,
+              "videoUrl": null,
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3069,
+              "name": "First Normal Form 1NF",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/database_normalization/3first_normal_form/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3070,
+              "name": "Second Normal Form 2NF",
+              "type": "video",
+              "durationSeconds": 360,
+              "videoUrl": "/legacy-media/database_normalization/4second_normal_form/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3071,
+              "name": "Third Normal Form 3NF",
+              "type": "video",
+              "durationSeconds": 240,
+              "videoUrl": "/legacy-media/database_normalization/6third_normal_form/index.mp4",
+              "transcriptPath": null
+            },
+            {
+              "contentId": 3072,
+              "name": "Module Summary Database Design",
+              "type": "video",
+              "durationSeconds": 120,
+              "videoUrl": "/legacy-media/database_normalization/9module_summary/index.mp4",
+              "transcriptPath": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "screeningQuestions": [
+    {
+      "id": 101,
+      "symptomType": 1,
+      "question": "Had problems pay attention when he/she was in class or doing his/her homework or reading a book or playing a game?"
+    },
+    {
+      "id": 102,
+      "symptomType": 2,
+      "question": "Had less fun doing things than he/she used to?"
+    },
+    {
+      "id": 103,
+      "symptomType": 2,
+      "question": "Seemed sad or depressed for several hours?"
+    },
+    {
+      "id": 104,
+      "symptomType": 3,
+      "question": "Seemed aggressive to things around him?"
+    },
+    {
+      "id": 105,
+      "symptomType": 3,
+      "question": "Seemed angry or lost his/her temper?"
+    },
+    {
+      "id": 106,
+      "symptomType": 4,
+      "question": "Seemed more irritated or easily annoyed than usual?"
+    },
+    {
+      "id": 107,
+      "symptomType": 4,
+      "question": "Had ignored to less response to your calls?"
+    },
+    {
+      "id": 108,
+      "symptomType": 5,
+      "question": "Started lots more projects than usual or did more risky things than usual?"
+    },
+    {
+      "id": 109,
+      "symptomType": 5,
+      "question": "Slept less than usual for him/her, but still had lots of energy?"
+    },
+    {
+      "id": 110,
+      "symptomType": 6,
+      "question": "Said he/she felt nervous, anxious, or scared?"
+    },
+    {
+      "id": 111,
+      "symptomType": 6,
+      "question": "Not been able to stop worrying?"
+    },
+    {
+      "id": 112,
+      "symptomType": 6,
+      "question": "Said he/she couldn't do things he/she wanted to or should have done, because they made him/her feel nervous?"
+    }
+  ],
+  "symptomQuestions": [
+    {
+      "symptomType": 1,
+      "question": "Often fails to give close attention to details or makes careless mistakes in schoolwork, work, or other activities."
+    },
+    {
+      "symptomType": 1,
+      "question": "Often has difficulty sustaining attention in tasks or play activities. "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often does not seem to listen when spoken to directly. "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often does not follow through on instructions and falls to finish schoolwork, chores, or dutie. "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often has difficulty organizing tasks and activities. "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often avoids, dislikes, or is reluctant to engage in tasks that require sustained mental effort (eg. shoolwork or homework). "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often loses things necessary for tasks or activities (eg. toys, school assignments, pencils, books, or tools). "
+    },
+    {
+      "symptomType": 1,
+      "question": "Often is distracted by extraneous stimuli. "
+    },
+    {
+      "symptomType": 2,
+      "question": "Could not stop feeling sad"
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt alone "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt like he/she couldn't do anything right "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt lonely "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt sad "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt unhappy "
+    },
+    {
+      "symptomType": 2,
+      "question": "Thought that his/her life was bad "
+    },
+    {
+      "symptomType": 2,
+      "question": "Didn't care about anything "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt stressed "
+    },
+    {
+      "symptomType": 2,
+      "question": "Felt too sad to eat "
+    },
+    {
+      "symptomType": 2,
+      "question": "Wanted to be by himself/herself "
+    },
+    {
+      "symptomType": 3,
+      "question": "My child felt mad. "
+    },
+    {
+      "symptomType": 3,
+      "question": "My child was so angry he/she felt like yell at somebody. "
+    },
+    {
+      "symptomType": 3,
+      "question": "My child was so angry he/she felt like throwing something. "
+    },
+    {
+      "symptomType": 3,
+      "question": "My child felt upset. "
+    },
+    {
+      "symptomType": 3,
+      "question": "When my child got mad, he/she stay mad for long. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Is easily annoyed by others. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Often loses his/her temper. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Stays angry for a long time. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Is angry most of the time. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Gets angry frequently. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Loses temper easily. "
+    },
+    {
+      "symptomType": 4,
+      "question": "Overall irritability causes him/her problems. "
+    },
+    {
+      "symptomType": 5,
+      "question": "[1] He/she does not feel happier or more cheerful than usual.[2] He/she occasionally feels happier or more cheerful than usual.[3] He/she often feels happier or more cheerful than usual. [4] He/she feels happier or more cheerful than usual most of the time.[5] He/she feels happier or more cheerful than usual all of the time. "
+    },
+    {
+      "symptomType": 5,
+      "question": "[1] He/she does not feel more self-confident than usual.[2] He/she occasionally feels more self-confident than usual. [3] He/she often feels more self-confident than usual. [4] He/she frequently feels more self-confident than usual. [5] He/she feels extremely self-confident all of the time. "
+    },
+    {
+      "symptomType": 5,
+      "question": "[1] He/she does not need less sleep than usual. [2] He/she occasionally needs less sleep than usual. [3] He/she often needs less sleep than usual. [4] He/she frequently needs less sleep than usual. [5] He/she can go all day and all night without any sleep and still not feel tired. "
+    },
+    {
+      "symptomType": 5,
+      "question": "[1] He/she does not talk nore than usual. [2] He/she occasionally tallks more than usual. [3] He/she often talks more than usual. [4] He/she frequently talks more than usual. [5] He/she talks constantly and cannot be interrupted. "
+    },
+    {
+      "symptomType": 5,
+      "question": "[1] He/she has not been more active (either socially, at work, home, or school) than usual. [2] He/she has occasionally been more active than usual. [3] He/she has often been mroe active than usual. [4] He/she has frequently been more active than usual. [5] He/she is constantly more active or on the go all the time. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Felt like something awful might happen. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Felt nervous. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Felt worried. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Felt scared. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Worried about what could happen to him/her "
+    },
+    {
+      "symptomType": 6,
+      "question": "Worried when he/she went to bed at night. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Got scared really easily. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Was afraid of going to school. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Worried when he/she was at home. "
+    },
+    {
+      "symptomType": 6,
+      "question": "Worried when he/she was away from home. "
+    }
+  ]
+}
